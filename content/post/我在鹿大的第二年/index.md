@@ -3,6 +3,7 @@ title: "我在鹿大的第二年"
 date: 2026-08-06T07:53:40+08:00
 draft: false
 description: "昨天的烦恼，今天想开了吗？"
+image : "1786006756442.jpg"
 readingTime : true
 categories:
 - 且歌且行
